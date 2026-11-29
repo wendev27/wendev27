@@ -1,203 +1,51 @@
-<h1 align="center">👋 Hi, I'm Wendell</h1>
+# Wendell — Backend, DevOps & Application Security
 
-<p align="center">
-  <a href="https://www.wendev.app">
-    <img src="https://img.shields.io/badge/Portfolio-wendev.app-orange?style=for-the-badge" />
-  </a>
-  <a href="mailto:wen.dev27@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-blue?style=for-the-badge" />
-  </a>
-  <a href="https://www.youtube.com/@WenDev27">
-    <img src="https://img.shields.io/badge/YouTube-WenDev27-red?style=for-the-badge&logo=youtube" />
-  </a>
+<p>
+  <a href="https://www.wendev.app"><img src="https://img.shields.io/badge/Portfolio-wendev.app-orange?style=for-the-badge" /></a>
+  <a href="mailto:wen.dev27@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-blue?style=for-the-badge" /></a>
 </p>
 
-<p align="center">
-4th-year IT student (Mobile and Web Application Development) focused on
-<b>backend engineering</b>, <b>DevSecOps</b>, and <b>cloud infrastructure</b>.
-<br/><br/>
-<b>Looking for backend / DevOps internships and junior roles.</b>
-</p>
+4th-year IT student (Mobile & Web Development). I build backend services,
+ship them through CI/CD, and secure them, with an application security focus.
 
-## 🎯 Current Focus
+**Looking for:** backend, DevOps, and security-focused internships and junior roles.
 
-- 🧩 **Backend engineering:** APIs, authentication, databases
-- 🐳 **Docker and cloud deployment:** Dockerized services on Cloud Run; AWS migration in progress
-- 🔒 **Security-minded development:** JWT auth, RBAC, CSRF protection, webhook verification
-- 🔄 **CI/CD and DevSecOps:** GitHub Actions, Docker Hub deployment, CodeQL and Trivy gates, branch protection ([DevSecOps-Learning-Lab](https://github.com/wendev27/DevSecOps-Learning-Lab))
-- 🏗️ **Architecture:** moving projects from prototypes to proper service layers
+---
 
-## 🤝 Experience
+## 🚀 Featured: [SmartFlood](https://github.com/wendev27/SmartFlood)
+*Sole developer · AI-assisted flood relief platform*
 
-- **Volunteer Software Developer, Codebility**
-  - Advanced from Intern to Codev tier within Codebility's contributor program.
-  - Contribute to team projects under senior engineer code review.
-  - **CodevPlay** (full-stack mini-games monorepo)
-    - [Chess UI overhaul #74](https://github.com/Zeff01/codev-play/pull/74): custom chessboard (Tailwind, chess.js), drag-and-drop with Framer Motion, material tracking; refactored types and utils per reviewer feedback
-    - [Dashboard #62](https://github.com/Zeff01/codev-play/pull/62): game dashboard (stats, quick play, active history, leaderboards)
-  - **Codebility Portal** (dev-talent platform)
-    - [Kanban member search #638](https://github.com/CodebilityDev/codebility-plus/pull/638): debounced search with timer cleanup and stale-response protection, duplicate-selection prevention, and clear marking of current project members;
-  <!-- Uncomment after the Portal PRs merge, and put it above CodevPlay:
-    - [PR title](LINK): what it fixed, plus a result
-  -->
-- **Volunteer IT Support and Software Developer, Medical Equipment Company**
-  - Diagnosed and repaired hardware and software faults; handled OS installation, hardware setup, and system configuration.
-  - Built internal tools for access to technical documentation.
-  - Advised on hardware compatibility, system requirements, and troubleshooting.
+- Independent backend and AI services on Google Cloud Run; frontend on Vercel
+- RBAC authorization, secure QR tokens, OWASP-based hardening
+- **In progress:** AWS migration (ECS/Fargate, Terraform) → [V5](https://github.com/wendev27/Smart-Flood-V5-AWS)
 
-## 🌐 Portfolio
+## 🔐 [DevSecOps-Learning-Lab](https://github.com/wendev27/DevSecOps-Learning-Lab)
+Solo lab built through pull requests, Jun 2026 to present.
 
-More projects and my learning journey: **[wendev.app](https://www.wendev.app)**
+- CI/CD with GitHub Actions: Node tests, Docker image builds, Docker Hub publishing
+- Security scanning in CI: CodeQL static analysis and Trivy container scanning
+- Branch protection on `main`, with CodeQL required before merge
+- Fixed a SQL injection and added rate limiting to a search endpoint in a lab app (OWASP practice)
+- Also hands-on: Docker Compose, Nginx reverse proxy with HTTPS, PostgreSQL, Redis, Prometheus/Grafana, Kubernetes (Kind)
 
-## 🚀 Featured Project
+More projects and write-ups: **[wendev.app](https://www.wendev.app)**
 
-**[SmartFlood](https://github.com/wendev27/SmartFlood)**: AI-assisted flood relief and disaster-response platform, built across five generations.
-- Frontend on Vercel; backend and AI services deployed as independent services on Google Cloud Run
-- Backend authorization, secure QR tokens, and OWASP hardening
-- Migrating to AWS (ECS/Fargate) with Terraform and CI/CD ([V5](https://github.com/wendev27/Smart-Flood-V5-AWS))
+## 🤝 Team Experience
 
-## 🛠️ Tech Stack
+**QA Intern** (current)
+- Test web and mobile application features, report defects with reproduction steps and severity, and verify fixes with developers before release
 
-**Primary**
-- **Backend:** Node.js, TypeScript, REST APIs, JWT/RBAC, PostgreSQL, Redis
-- **Frontend:** React, Next.js, Tailwind CSS
-- **DevOps and Security:** Docker, GitHub Actions, Trivy, CodeQL, Prometheus/Grafana, Kubernetes (Kind), Linux, Bash, Git
-- **Cloud:** Google Cloud Run, Vercel, Render; AWS ECS/Fargate and Terraform in progress
+**Volunteer Software Developer, Codebility** (current)
+- merged contributions across 2 projects:
+  -**CoDev Play** (browser-based multi-game platform)
+  -**Codebility Portal** (workspace for projects, teams, and Kanban workflows)
+- Evidence and PR links: [wendev.app/fullstack#collaboration](https://www.wendev.app/fullstack#collaboration)
 
-**Also worked with**
-- Databases: MySQL, MongoDB, Supabase, Firebase, SQL Server
-- Languages and frameworks: PHP/Laravel, Java, C#, C++, Arduino/ESP32
-- Earlier deployments: Railway, Heroku
+**Volunteer IT Support, Medical Equipment Company** (current)
+- Hardware and software troubleshooting, OS installation, and system setup.
 
-<!--
-## ⚙️ Tech Stack
+## 🧰 Toolkit
 
-**Backend**
+**Used in projects:** Node.js · TypeScript · PostgreSQL · Docker · GitHub Actions · CodeQL · Trivy · JWT · RBAC · CSRF protection · Webhook verification · Google Cloud Run · Linux · Bash · React · Next.js · Tailwind CSS
 
-<table>
-<tr>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=nodejs" width="48"/><br/>Node.js
-</td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=ts" width="48"/><br/>TypeScript
-</td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=php" width="48"/><br/>PHP
-</td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=laravel" width="48"/><br/>Laravel
-</td>
-</tr>
-</table>
-
-**Frontend**
-
-<table>
-<tr>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=react" width="48"/><br/>React
-</td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=nextjs" width="48"/><br/>Next.js
-</td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=js" width="48"/><br/>JavaScript
-</td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=tailwind" width="48"/><br/>Tailwind CSS
-</td>
-</tr>
-</table>
-
-**Databases**
-
-<table>
-<tr>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=postgres" width="48"/><br/>PostgreSQL
-</td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=mysql" width="48"/><br/>MySQL
-</td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=mongodb" width="48"/><br/>MongoDB
-</td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=supabase" width="48"/><br/>Supabase
-</td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=firebase" width="48"/><br/>Firebase
-</td>
-<td align="center">
-<img src="https://simpleicons.dev/icons?icons=microsoftsqlserver&theme=dark" width="48"/><br/>SQL Server
-</td>
-</tr>
-</table>
-
-**DevOps & Workflow**
-
-<table>
-<tr>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=linux" width="48"/><br/>Linux
-</td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=docker" width="48"/><br/>Docker
-</td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=git" width="48"/><br/>Git
-</td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=github" width="48"/><br/>GitHub
-</td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=githubactions" width="48"/><br/>GitHub Actions
-</td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=bash" width="48"/><br/>Bash
-</td>
-</tr>
-</table>
-
-**Deployment Platforms**
-
-<table>
-<tr>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=vercel" width="48"/><br/>Vercel
-</td>
-<td align="center">
-<img src="https://cdn.simpleicons.org/railway/white" width="40"/><br/>Railway
-</td>
-<td align="center">
-<img src="https://cdn.simpleicons.org/render/white" width="48"/><br/>Render
-</td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=heroku" width="48"/><br/>Heroku
-</td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=gcp" width="48"/><br/>Cloud Run
-</td>
-</tr>
-</table>
-
-**Additional Experience**
-
-<table>
-<tr>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=cs" width="48"/><br/>C#
-</td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=cpp" width="48"/><br/>C++
-</td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=java" width="48"/><br/>Java
-</td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=arduino" width="48"/><br/>Arduino
-</td>
-</tr>
-</table>
--->
+**Learning:** AWS (ECS/Fargate) · Terraform
