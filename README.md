@@ -19,6 +19,9 @@ ship them through CI/CD, and secure them, with an application security focus.
 - RBAC authorization, secure QR tokens, OWASP-based hardening
 - **In progress:** AWS migration (ECS/Fargate, Terraform) → [V5](https://github.com/wendev27/Smart-Flood-V5-AWS)
 
+## 🛡️ [SafetripExplorerPH](https://github.com/wendev27/SafetripExplorerPH)
+Security-focused full-stack app with JWT auth, RBAC and session management. Scanned with OWASP ZAP and reviewed the code, then fixed findings through pull requests, including security headers and cross-origin signup access ([#3](https://github.com/wendev27/SafetripExplorerPH/pull/3)–[#6](https://github.com/wendev27/SafetripExplorerPH/pull/6)).
+
 ## 🔐 [DevSecOps-Learning-Lab](https://github.com/wendev27/DevSecOps-Learning-Lab)
 Solo lab built through pull requests, Jun 2026 to present.
 
@@ -36,9 +39,9 @@ More projects and write-ups: **[wendev.app](https://www.wendev.app)**
 - Test web and mobile application features, report defects with reproduction steps and severity, and verify fixes with developers before release
 
 **Volunteer Software Developer, Codebility** (current)
-- merged contributions across 2 projects:
-  -**CoDev Play** (browser-based multi-game platform)
-  -**Codebility Portal** (workspace for projects, teams, and Kanban workflows)
+- 7 merged contributions across 2 projects, under senior engineer code review:
+  - **CoDev Play** (browser-based multi-game platform)
+  - **Codebility Portal** (workspace for projects, teams, and Kanban workflows)
 - Evidence and PR links: [wendev.app/fullstack#collaboration](https://www.wendev.app/fullstack#collaboration)
 
 **Volunteer IT Support, Medical Equipment Company** (current)
@@ -46,6 +49,6 @@ More projects and write-ups: **[wendev.app](https://www.wendev.app)**
 
 ## 🧰 Toolkit
 
-**Used in projects:** Node.js · TypeScript · PostgreSQL · Docker · GitHub Actions · CodeQL · Trivy · JWT · RBAC · CSRF protection · Webhook verification · Google Cloud Run · Linux · Bash · React · Next.js · Tailwind CSS
+**Used in projects:** Node.js · TypeScript · PostgreSQL · Docker · GitHub Actions · CodeQL · Trivy · OWASP ZAP · JWT · RBAC · CSRF protection · Google Cloud Run · Linux · Bash · React · Next.js · Tailwind CSS
 
 **Learning:** AWS (ECS/Fargate) · Terraform
