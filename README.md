@@ -1,8 +1,15 @@
 # Wendell — Backend, DevOps & Application Security
 
 <p>
-  <a href="https://www.wendev.app"><img src="https://img.shields.io/badge/Portfolio-wendev.app-orange?style=for-the-badge" /></a>
-  <a href="mailto:wen.dev27@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-blue?style=for-the-badge" /></a>
+  <a href="https://www.wendev.app">
+    <img src="https://img.shields.io/badge/Portfolio-wendev.app-orange?style=for-the-badge" />
+  </a>
+  <a href="https://www.youtube.com/@WenDev27">
+    <img src="https://img.shields.io/badge/YouTube-WenDev27-red?style=for-the-badge&logo=youtube&logoColor=white" />
+  </a>
+  <a href="mailto:wen.dev27@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-blue?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
 </p>
 
 4th-year IT student (Mobile & Web Development). I build backend services,
