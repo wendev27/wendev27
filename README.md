@@ -55,7 +55,7 @@ More projects and write-ups: **[wendev.app](https://www.wendev.app)**
 
 **Volunteer IT Support, Medical Equipment Company** (2025 – present)
 - Troubleshoot and repair hardware and software, replace and upgrade components, handle OS installation and system setup
-- Built an internal Technical Manual Catalog tool for technical documentation access ([repo]((https://github.com/wendev27/Technical-Manual-Catalog)))
+- Built an internal Technical Manual Catalog tool for technical documentation access ([repo](https://github.com/wendev27/Technical-Manual-Catalog))
 
 ## 🧰 Toolkit
 
