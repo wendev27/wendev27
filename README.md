@@ -12,8 +12,9 @@
   </a>
 </p>
 
-4th-year IT student (Mobile & Web Development). I build backend services,
-ship them through CI/CD, and secure them, with an application security focus.
+Graduating BSIT student (Class of 2027), specializing in Mobile & Web Development.
+I build backend services, ship them through CI/CD, and secure them, with an
+application security focus.
 
 **Looking for:** backend, DevOps, and security-focused internships and junior roles.
 
@@ -42,17 +43,19 @@ More projects and write-ups: **[wendev.app](https://www.wendev.app)**
 
 ## 🤝 Team Experience
 
-**QA Intern** (current)
+**QA Intern, Cyber Solutions Incorporated** (Nov 2026 – present)
 - Test web and mobile application features, report defects with reproduction steps and severity, and verify fixes with developers before release
 
-**Volunteer Software Developer, Codebility** (current)
-- 7 merged contributions across 2 projects, under senior engineer code review:
+**Volunteer Software Developer, Codebility** (Mar 2026 – present)
+- 8 merged pull requests across 2 projects, under senior engineer code review:
   - **CoDev Play** (browser-based multi-game platform)
   - **Codebility Portal** (workspace for projects, teams, and Kanban workflows)
-- Evidence and PR links: [wendev.app/fullstack#collaboration](https://www.wendev.app/fullstack#collaboration)
+- Investigated a recurring image bug (black bars on uploads): ruled out frontend causes and escalated to a backend review that traced it to padding added during image processing before storage
+- Evidence and PR links: [wendev.app/experience](https://www.wendev.app/experience)
 
-**Volunteer IT Support, Medical Equipment Company** (current)
-- Hardware and software troubleshooting, OS installation, and system setup.
+**Volunteer IT Support, Medical Equipment Company** (2025 – present)
+- Troubleshoot and repair hardware and software, replace and upgrade components, handle OS installation and system setup
+- Built an internal Technical Manual Catalog tool for technical documentation access ([repo]((https://github.com/wendev27/Technical-Manual-Catalog)))
 
 ## 🧰 Toolkit
 
