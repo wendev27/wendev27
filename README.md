@@ -43,7 +43,7 @@ More projects and write-ups: **[wendev.app](https://www.wendev.app)**
 
 ## 🤝 Team Experience
 
-**QA Intern, Cyber Solutions Incorporated** (Nov 2026 – present)
+**QA Intern, Reignite Cyber Solutions Incorporated** (Nov 2026 – present)
 - Test web and mobile application features, report defects with reproduction steps and severity, and verify fixes with developers before release
 
 **Volunteer Software Developer, Codebility** (Mar 2026 – present)
