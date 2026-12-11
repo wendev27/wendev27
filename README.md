@@ -41,20 +41,23 @@ Solo lab built through pull requests, Jun 2026 to present.
 
 More projects and write-ups: **[wendev.app](https://www.wendev.app)**
 
-## 🤝 Team Experience
+## 🤝 Professional Experience & Open Source
 
 **QA Intern, Reignite Cyber Solutions Incorporated** (Nov 2026 – present)
 - Test web and mobile application features, report defects with reproduction steps and severity, and verify fixes with developers before release
+- Participate in regression testing and retest fixes with developers before release.
+- Track test cases and requirement verification in Asana, maintaining screenshot and screen-recording evidence for tested features and defects.
 
-**Volunteer Software Developer, Codebility** (Mar 2026 – present)
+**Volunteer Software Developer, Codebility (Open Source)** (Mar 2026 – present)
 - 8 merged pull requests across 2 projects, under senior engineer code review:
   - **CoDev Play** (browser-based multi-game platform)
   - **Codebility Portal** (workspace for projects, teams, and Kanban workflows)
 - Investigated a recurring image bug (black bars on uploads): ruled out frontend causes and escalated to a backend review that traced it to padding added during image processing before storage
 - Evidence and PR links: [wendev.app/experience](https://www.wendev.app/experience)
 
-**Volunteer IT Support, Medical Equipment Company** (2025 – present)
-- Troubleshoot and repair hardware and software, replace and upgrade components, handle OS installation and system setup
+**Freelance IT Support — KVP Health Incorporated (Part-time)** (2025 – present)
+- Troubleshoot and repair laptops, desktop computers, and hardware components, including component replacement and upgrades.
+- Install operating systems, configure desktop units, and perform system setup for computers used to operate and support medical equipment.
 - Built an internal Technical Manual Catalog tool for technical documentation access ([repo](https://github.com/wendev27/Technical-Manual-Catalog))
 
 ## 🧰 Toolkit
