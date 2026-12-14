@@ -1,4 +1,4 @@
-# Wendell — Full-Stack Developer · DevOps Foundations
+# Full-Stack Developer · DevOps Foundations
  
 <p>
   <a href="https://www.wendev.app">
